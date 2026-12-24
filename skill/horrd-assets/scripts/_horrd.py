@@ -24,7 +24,7 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def _open(path, timeout=15):
-    request = Request(BASE + path, headers={"User-Agent": "dcc-asset-horrd/0.1.0"})
+    request = Request(BASE + path, headers={"User-Agent": "dcc-asset-horrd/0.1.1"})
     try:
         return build_opener(NoRedirect).open(request, timeout=timeout)
     except HTTPError as exc:

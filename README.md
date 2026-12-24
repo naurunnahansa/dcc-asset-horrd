@@ -4,7 +4,7 @@ Find CC0 props by name, inspect a candidate and download a verified GLB for a DC
 
 ## Install
 
-Use DCC-MCP Core 0.22.6 or newer and a compatible DCC-MCP CLI.
+Use DCC-MCP Core 0.22.5 or newer and a compatible DCC-MCP CLI.
 
 ```sh
 dccmcp marketplace add naurunnahansa/dcc-asset-horrd
@@ -30,4 +30,4 @@ The downloader checks the source, size, SHA-256 and GLB header. It rejects redir
 
 ## Test
 
-In a Python 3.12 environment with `dcc-mcp-core==0.22.6` installed, run `python -m unittest discover -s tests`. Tests use local fixtures and make no network calls.
+In a Python 3.12 environment with `dcc-mcp-core==0.22.5` installed, run `python -m unittest discover -s tests`. Tests use local fixtures and make no network calls.

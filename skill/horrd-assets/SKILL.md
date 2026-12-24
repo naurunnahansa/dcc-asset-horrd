@@ -1,10 +1,10 @@
 ---
 name: horrd-assets
 description: Search Horrd for CC0 3D models, inspect metadata and download a verified GLB for a DCC adapter.
-compatibility: "dcc-mcp-core 0.22.6+, HTTPS access to horrd.com"
+compatibility: "dcc-mcp-core 0.22.5+, HTTPS access to horrd.com"
 metadata:
   dcc-mcp:
-    version: v0.1.0
+    version: v0.1.1
     dcc: python
     layer: domain
     tags: [asset, horrd, cc0, glb, download]
