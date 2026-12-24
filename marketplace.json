@@ -1,7 +1,7 @@
 {
   "name": "horrd-assets",
   "schemaVersion": "1",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "interface": {
     "displayName": "Horrd assets",
     "description": "CC0 3D models for DCC-MCP."
@@ -11,7 +11,7 @@
     {
       "name": "dcc-asset-horrd",
       "description": "Find CC0 models on Horrd and download verified GLBs with source and license metadata for scene import.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "dcc": [
         "maya",
         "blender",
@@ -28,11 +28,11 @@
       ],
       "category": "Asset Providers",
       "maintainer": "naurunnahansa",
-      "minCoreVersion": "0.22.6",
+      "minCoreVersion": "0.22.5",
       "source": {
         "type": "git",
         "url": "https://github.com/naurunnahansa/dcc-asset-horrd",
-        "ref": "e9315724ce5c4026e2de5ff94d7c33918e66f5ff",
+        "ref": "4bffb6382ac4790ea459f56fe7786724d01c2ede",
         "skillRoots": [
           "skill/horrd-assets"
         ]
