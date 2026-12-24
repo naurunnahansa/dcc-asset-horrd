@@ -4,7 +4,13 @@ Find CC0 props by name, inspect a candidate and download a verified GLB for a DC
 
 ## Install
 
-Use DCC-MCP Core 0.22.5 or newer and a compatible DCC-MCP CLI.
+Tested with DCC-MCP CLI 0.23.4 and Core 0.22.5 and 0.22.6. Install this exact version using the pinned provider catalog.
+
+```sh
+dccmcp marketplace install dcc-asset-horrd --dcc blender --source https://raw.githubusercontent.com/naurunnahansa/dcc-asset-horrd/be3bace19d0caf727b19d7a773d78cb1572b859b/marketplace.json
+```
+
+Reload your adapter to discover the skill. For future updates, you can register the provider catalog and inspect the version it offers before installation.
 
 ```sh
 dccmcp marketplace add naurunnahansa/dcc-asset-horrd
